@@ -1,0 +1,27 @@
+# Python & uv virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version
+
+# Pytest & Playwright test artifacts
+.pytest_cache/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+playwright/.auth/
+
+# Environment variables & secrets
+.env
+.env.*
+
+# macOS / OS files
+.DS_Store
+Thumbs.db
+
+# IDEs & Editors
+.vscode/
+.idea/
