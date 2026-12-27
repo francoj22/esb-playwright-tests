@@ -1,6 +1,7 @@
 # ESB Networks Power Check — Playwright E2E Tests
 
 Automated end-to-end UI tests built with **Python**, **Pytest**, and **Playwright** to verify the ESB Networks [Report a Fault / Check my Power Status](https://esbnetworks.ie) flow.
+![Playwright ESB PowerCheck Test Run](docs/images/test-run.png)
 
 > **Disclaimer:** These are **unofficial** test cases created for personal, educational, and portfolio purposes. This project is not affiliated with, endorsed by, or maintained by ESB Networks.
 
@@ -32,4 +33,3 @@ pip install pytest pytest-playwright
 
 # 3. Install browser binaries (Chromium, Firefox, WebKit)
 playwright install
-# esb-playwright-tests
